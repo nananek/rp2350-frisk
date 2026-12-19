@@ -8,7 +8,7 @@ jobs:
   check-and-fab:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Pull KiCad 10
         run: docker pull kicad/kicad:10.0
